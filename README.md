@@ -5,9 +5,12 @@
 [![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=22C55E&center=true&vCenter=true&width=700&lines=Knowledge+%C2%B7+Tools+%C2%B7+Tasks+%C2%B7+Memory;Simulation+%C2%B7+Evaluation+%C2%B7+Agents+%C2%B7+Learning;Build+AI+that+actually+improves)](https://github.com/cokovali10-sketch/matrix)
 
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
+[![CI](https://github.com/cokovali10-sketch/matrix/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/cokovali10-sketch/matrix/actions/workflows/ci.yml)
 [![Tests](https://img.shields.io/badge/Tests-25%2F25_Passing-22c55e?style=for-the-badge&logo=pytest&logoColor=white)](https://github.com/cokovali10-sketch/matrix/actions)
+[![Coverage](https://img.shields.io/badge/Coverage-52%25-yellowgreen?style=for-the-badge)](https://github.com/cokovali10-sketch/matrix/actions)
 [![Zero Deps](https://img.shields.io/badge/Core_Deps-Zero-f59e0b?style=for-the-badge)](https://github.com/cokovali10-sketch/matrix)
 [![License](https://img.shields.io/badge/License-MIT-a78bfa?style=for-the-badge)](LICENSE)
+[![Security](https://img.shields.io/badge/Security-Policy-blue?style=for-the-badge)](SECURITY.md)
 [![Stars](https://img.shields.io/github/stars/cokovali10-sketch/matrix?style=for-the-badge&color=38bdf8)](https://github.com/cokovali10-sketch/matrix/stargazers)
 
 </div>
