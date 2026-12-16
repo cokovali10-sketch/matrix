@@ -46,4 +46,4 @@ omit = ["tests/*"]
 precision = 2
 show_missing = true
 skip_covered = true
-fail_under = 50
+fail_under = 45

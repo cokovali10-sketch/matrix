@@ -7,7 +7,7 @@
 [![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![CI](https://github.com/cokovali10-sketch/matrix/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/cokovali10-sketch/matrix/actions/workflows/ci.yml)
 [![Tests](https://img.shields.io/badge/Tests-25%2F25_Passing-22c55e?style=for-the-badge&logo=pytest&logoColor=white)](https://github.com/cokovali10-sketch/matrix/actions)
-[![Coverage](https://img.shields.io/badge/Coverage-52%25-yellowgreen?style=for-the-badge)](https://github.com/cokovali10-sketch/matrix/actions)
+[![Coverage](https://img.shields.io/badge/Coverage-47%25-yellow?style=for-the-badge)](https://github.com/cokovali10-sketch/matrix/actions)
 [![Zero Deps](https://img.shields.io/badge/Core_Deps-Zero-f59e0b?style=for-the-badge)](https://github.com/cokovali10-sketch/matrix)
 [![License](https://img.shields.io/badge/License-MIT-a78bfa?style=for-the-badge)](LICENSE)
 [![Security](https://img.shields.io/badge/Security-Policy-blue?style=for-the-badge)](SECURITY.md)

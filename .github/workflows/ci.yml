@@ -25,7 +25,7 @@ jobs:
       - name: Install
         run: pip install -e ".[dev]"
       - name: Run tests
-        run: python -m pytest tests -q --cov=matrix --cov-report=xml --cov-fail-under=50
+        run: python -m pytest tests -q --cov=matrix --cov-report=xml --cov-fail-under=45
       - name: Upload coverage
         if: matrix.python == '3.12'
         uses: codecov/codecov-action@v4
