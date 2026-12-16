@@ -9,3 +9,6 @@ dist/
 *.db-wal
 *.db-shm
 .matrix_sandbox/
+.coverage
+coverage.xml
+htmlcov/
